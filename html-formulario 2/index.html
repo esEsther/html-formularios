@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulario denuncia</title>
+        <link rel="stylesheet" href="diseño.css">
+    </head>
+
+    <body>
+        <form action="#">
+            <label for="fecha">Fecha:</label>
+            <input type="date" id="fecha" name="fecha"><br><br>
+
+            <label for="hora">Hora:</label>
+            <input type="time" id="hora" name="hora"><br><br>
+
+            <label for="rango-de-precio">Rango de precio</label>
+            <input type="range" id="rango-de-precio" name="rango-de-precio" min="0" max="2000">
+            <br><br>
+
+            <!--- cómo se hace un selector dentro de otro?-->
+
+            <h3>Tipo de bicicleta</h3>           
+
+                <p>Urbana</p>
+
+                    <input type="radio" id="cl" name="tipo" value="cl">
+                    <label for="cl">Bicicleta Clásica</label>
+
+                    <input type="radio" id="pl" name="tipo" value="pl">
+                    <label for="pl">Bicicleta Plegable</label>
+
+                     <input type="radio" id="el" name="tipo" value="el">
+                    <label for="el">Bicicleta Eléctrica</label>
+
+                    <input type="radio" id="co" name="tipo" value="co">
+                    <label for="co">Bicicleta Commuter</label>
+
+                <p>Montaña</p>
+
+                    <input type="radio" id="sp" name="tipo" value="sp">
+                    <label for="sp">Bicicleta de tipo Sport</label>
+
+                    <input type="radio" id="tr" name="tipo" value="tr">
+                    <label for="tr">Bicicleta de tipo Trail o Hard tril</label>
+
+                    <input type="radio" id="xc" name="tipo" value="xc">
+                    <label for="xc">Bicicleta para XC o Cross Country</label>
+
+                
+                <p>Carreras</p>
+                    <input type="radio" id="gf" name="tipo" value="gf">
+                    <label for="gf">Bicicleta Gran Fondo</label>
+
+                    <input type="radio" id="ra" name="tipo" value="ra">
+                    <label for="ra">Bicicleta Racing</label>
+
+                    <input type="radio" id="ae" name="tipo" value="ae">
+                    <label for="ae">Bicicletas Aero</label>
+
+            </select><br><br>
+
+            <label for="accesorios">Accesorios</label>
+            <select id="accesorios" name="accesorios" multiple>
+                <option value="ruedines">Ruedines</option>
+                <option value="hinchadores">Hinchadores</option>
+                <option value="rodillos">Rodillos</option>
+                <option value="bomba">Bomba de aire</option>
+                <option value="alforja">alforja</option>
+                <option value="sillaportabebes">Silla portabebés</option>
+            </select><br><br>
+            
+            <label for="marca">Maraca</label>
+            <select id="marca" name="marca" multiple>
+                <option value="specialized">specialized</option>
+                <option value="trek">trek</option>
+                <option value="merida">merida</option>
+                <option value="scott">scott</option>
+                <option value="giant">giant</option>
+                <option value="cube">cube</option>
+                <option value="lapierre">lapierre</option>
+                <option value="orbea">orbea</option>
+                <option value="cannondale">cannondale</option>
+                <option value="bmc">bmc</option>
+                <option value="canyon">canyon</option>
+                <option value="look">look</option>
+                <option value="protek">protek</option>
+                <option value="megamo">megamo</option>
+                <option value="pinarello">pinarello</option>
+                <option value="bianchi">bianchi</option>
+                <option value="bh">bh</option>
+                <option value="factor">factor</option>
+                <option value="ghost">ghost</option>
+                <option value="cervelo">cevélo</option>
+                <option value="argon">argon</option>
+            </select><br><br>
+            
+            
+        <input type="submit" value="Enviar">
+
+        </form>
+    </body>
+</html>

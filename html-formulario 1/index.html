@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulario html</html></title>
+    </head>
+
+    <body>
+        <header>
+            <h2>Regístrate al club</h2>
+        </header>
+
+        <form 
+            action="#" 
+            method="post" 
+            autocomplete="on" 
+            name="RegistroClub">
+
+            <!-- Campos del formulario aquí -->
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos" required placeholder="Tus apellidos">
+
+             <label for="edad">Edad:</label>
+            <input type="number" id="edad" name="edad" required placeholder="Tu edad">
+
+            <p>Género:</p>
+            <input type="radio" id="hombre" name="genero" value="hombre">
+            <label for="hombre">Hombre</label>
+            <input type="radio" id="mujer" name="genero" value="mujer">
+            <label for="mujer">Mujer</label>
+            <input type="radio" id="no-binario" name="genero" value="no-binario">
+            <label for="no-binario">No Binario</label><br><br><br>
+
+            <!-- Casilla de verificación -->
+            <input type="checkbox" id="mesientodelclub" name="mesientodelclub" value="sí">
+            <label for="mesientodelclub">Me siento del club</label><br><br>
+
+            <label for="sobreti">Sobre ti:</label>
+            <textarea id="sobreti" name="sobreti" rows="4" cols="50" placeholder="Cuéntanos algo sobre ti"></textarea>
+
+            <p>Datos de conctacto:</p>
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="ejemplo@dominio.com" required>
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="123-456-7890">
+
+        </form>
+    </body>
+</html>
