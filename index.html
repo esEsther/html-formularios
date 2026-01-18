@@ -12,6 +12,7 @@
         </header>
 
         <form 
+            id="formularioRegistroClub"
             action="#" 
             method="post" 
             autocomplete="on" 
@@ -20,13 +21,19 @@
             <!-- Campos del formulario aquí -->
 
             <label for="nombre">Nombre:</label>
-            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+            <!-- required -->
+             
 
             <label for="apellidos">Apellidos:</label>
-            <input type="text" id="apellidos" name="apellidos" required placeholder="Tus apellidos">
+            <input type="text" id="apellidos" name="apellidos"  placeholder="Tus apellidos">
+            <!-- required  -->
+           
 
              <label for="edad">Edad:</label>
-            <input type="number" id="edad" name="edad" required placeholder="Tu edad">
+            <input type="number" id="edad" name="edad" placeholder="Tu edad">
+            <!-- required  -->
+            
 
             <p>Género:</p>
             <input type="radio" id="hombre" name="genero" value="hombre">
@@ -45,10 +52,14 @@
 
             <p>Datos de conctacto:</p>
             <label for="email">Correo Electrónico:</label>
-            <input type="email" id="email" name="email" placeholder="ejemplo@dominio.com" required>
+            <input type="email" id="email" name="email" placeholder="ejemplo@dominio.com" >
+            <!-- required -->
             <label for="telefono">Teléfono:</label>
             <input type="tel" id="telefono" name="telefono" placeholder="123-456-7890">
 
+            <button type="submit">Enviar</button>
+
         </form>
+        <script src="formularios.js"></script>
     </body>
 </html>
